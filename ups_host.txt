@@ -1,0 +1,1 @@
+WidgetBlueprintGeneratedClass /Game/Core/Assets/HUD/Widgets/HUD_Widget.HUD_Widget_C
