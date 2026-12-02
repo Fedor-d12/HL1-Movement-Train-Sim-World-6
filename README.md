@@ -15,7 +15,7 @@
 
 - Train Sim World 6 (Steam).
 - UE4SS для TSW, установленный в папку игры. Признак: рядом с `TS2Prototype-Win64-Shipping.exe` есть папка `ue4ss` и файл `dwmapi.dll`.
-
+-путь для ue4ss: ...\Train Sim World 6\WindowsNoEditor\TS2Prototype\Binaries\Win64
 ## Установка
 
 1. Откройте папку:
